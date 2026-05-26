@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Una aplicación de gestión del tiempo y tareas minimalista y sofisticada con un diseño de alta gama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
